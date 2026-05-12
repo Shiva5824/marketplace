@@ -1,6 +1,6 @@
 # SellChey Environment Setup
 
-Do not paste real API secrets into chat, screenshots, GitHub, or commits. Put them only in:
+paste real API secrets them only in:
 
 - `frontend/.env.local`
 - `backend/.env`
